@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CasaNova - Your Lifestyle Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>CasaNova</h1>
+                    <p class="tagline">Discover Your Lifestyle</p>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Premium Lifestyle Magazine</span>
+                <h2 class="hero-title">Welcome to CasaNova</h2>
+                <p class="hero-description">Your premier destination for luxury living, expert recommendations, and lifestyle inspiration across six curated categories</p>
+                <div class="hero-buttons">
+                    <a href="#featured" class="btn-primary">Explore Articles</a>
+                    <a href="about.html" class="btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-newspaper"></i></div>
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Expert Articles</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Active Readers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-star"></i></div>
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Product Reviews</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fas fa-award"></i></div>
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Categories</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Showcase -->
+    <section class="categories-showcase">
+        <div class="container">
+            <h2 class="section-title">Explore Our Categories</h2>
+            <p class="section-subtitle">Discover curated content across six lifestyle dimensions</p>
+            <div class="categories-grid">
+                <div class="category-card" data-category="fashion">
+                    <div class="category-card-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Fashion & Accessories</h3>
+                    <p>Latest trends and style guides</p>
+                    <a href="categories.html#fashion" class="category-link">View Details →</a>
+                </div>
+                <div class="category-card" data-category="health">
+                    <div class="category-card-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Health & Beauty</h3>
+                    <p>Wellness tips and beauty secrets</p>
+                    <a href="categories.html#health" class="category-link">View Details →</a>
+                </div>
+                <div class="category-card" data-category="home">
+                    <div class="category-card-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Home & Garden</h3>
+                    <p>Interior design inspiration</p>
+                    <a href="categories.html#home" class="category-link">View Details →</a>
+                </div>
+                <div class="category-card" data-category="travel">
+                    <div class="category-card-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Travel & Accommodation</h3>
+                    <p>Luxury destinations worldwide</p>
+                    <a href="categories.html#travel" class="category-link">View Details →</a>
+                </div>
+                <div class="category-card" data-category="finance">
+                    <div class="category-card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Finance & Insurance</h3>
+                    <p>Smart money management</p>
+                    <a href="categories.html#finance" class="category-link">View Details →</a>
+                </div>
+                <div class="category-card" data-category="food">
+                    <div class="category-card-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Food & Beverage</h3>
+                    <p>Culinary excellence & recipes</p>
+                    <a href="categories.html#food" class="category-link">View Details →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter Section -->
+    <section class="search-filter">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search articles...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="fashion">Fashion & Accessories</button>
+                <button class="filter-btn" data-category="health">Health & Beauty</button>
+                <button class="filter-btn" data-category="home">Home & Garden</button>
+                <button class="filter-btn" data-category="travel">Travel & Accommodation</button>
+                <button class="filter-btn" data-category="finance">Finance & Insurance</button>
+                <button class="filter-btn" data-category="food">Food & Beverage</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="articles-section" id="featured">
+        <div class="container">
+            <h2 class="section-title">Latest Articles</h2>
+            <p class="section-subtitle">Expert insights and recommendations for your lifestyle</p>
+            <div class="articles-grid" id="articlesGrid">
+                <!-- Article 1 -->
+                <article class="article-card" data-category="fashion" data-date="2025-01-15">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80" alt="Fashion Trends">
+                        <span class="category-badge">Fashion & Accessories</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="date"><i class="far fa-calendar"></i> January 15, 2025</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <h3 class="article-title">Top 10 Fashion Trends to Watch in 2025</h3>
+                        <p class="article-excerpt">Discover the most anticipated fashion trends of 2025, from sustainable fabrics to innovative accessories that will redefine your wardrobe...</p>
+                        <a href="article1.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 2 -->
+                <article class="article-card" data-category="health" data-date="2025-03-10">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800&q=80" alt="Skincare Products">
+                        <span class="category-badge">Health & Beauty</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="date"><i class="far fa-calendar"></i> March 10, 2025</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 10 min read</span>
+                        </div>
+                        <h3 class="article-title">Complete Guide to Natural Skincare Routine</h3>
+                        <p class="article-excerpt">Learn about the best natural skincare products and create a personalized routine that keeps your skin glowing and healthy all year round...</p>
+                        <a href="article2.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 3 -->
+                <article class="article-card" data-category="home" data-date="2025-05-20">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1556912173-3bb406ef7e77?w=800&q=80" alt="Modern Home Interior">
+                        <span class="category-badge">Home & Garden</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="date"><i class="far fa-calendar"></i> May 20, 2025</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 12 min read</span>
+                        </div>
+                        <h3 class="article-title">Transform Your Home: Modern Interior Design Ideas</h3>
+                        <p class="article-excerpt">Explore stunning interior design concepts that blend functionality with aesthetics, featuring the best furniture and decor products...</p>
+                        <a href="article3.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="article-card" data-category="travel" data-date="2025-07-05">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80" alt="Luxury Hotel">
+                        <span class="category-badge">Travel & Accommodation</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="date"><i class="far fa-calendar"></i> July 5, 2025</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 9 min read</span>
+                        </div>
+                        <h3 class="article-title">Best Luxury Hotels in Europe for Summer 2025</h3>
+                        <p class="article-excerpt">Planning your summer getaway? Discover the most exquisite hotels across Europe that offer unforgettable experiences and premium services...</p>
+                        <a href="article4.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Article 5 -->
+                <article class="article-card" data-category="food" data-date="2025-08-18">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Gourmet Food">
+                        <span class="category-badge">Food & Beverage</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="date"><i class="far fa-calendar"></i> August 18, 2025</span>
+                            <span class="read-time"><i class="far fa-clock"></i> 11 min read</span>
+                        </div>
+                        <h3 class="article-title">Gourmet Kitchen Essentials: Top Products Review</h3>
+                        <p class="article-excerpt">Elevate your culinary skills with our comprehensive review of premium kitchen tools, ingredients, and cooking platforms...</p>
+                        <a href="article5.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination" id="pagination">
+                <button class="page-btn" data-page="prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="page-btn active" data-page="1">1</button>
+                <button class="page-btn" data-page="2">2</button>
+                <button class="page-btn" data-page="3">3</button>
+                <button class="page-btn" data-page="next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Stay Inspired</h2>
+                    <p>Subscribe to our newsletter and receive the latest lifestyle tips, product reviews, and exclusive content delivered to your inbox weekly.</p>
+                    <ul class="newsletter-benefits">
+                        <li><i class="fas fa-check-circle"></i> Weekly lifestyle inspiration</li>
+                        <li><i class="fas fa-check-circle"></i> Exclusive product recommendations</li>
+                        <li><i class="fas fa-check-circle"></i> Early access to new articles</li>
+                    </ul>
+                </div>
+                <div class="newsletter-form">
+                    <form id="newsletterForm">
+                        <div class="form-row">
+                            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+                            <button type="submit" class="newsletter-btn">
+                                Subscribe <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <p class="newsletter-privacy">
+                            <i class="fas fa-lock"></i> We respect your privacy. Unsubscribe anytime.
+                        </p>
+                    </form>
+                    <div class="newsletter-success" id="newsletterSuccess">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Thank you for subscribing! Check your email to confirm.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CasaNova</h3>
+                    <p>Your premier destination for lifestyle inspiration across fashion, beauty, home, travel, finance, and culinary excellence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="categories.html#fashion">Fashion</a></li>
+                        <li><a href="categories.html#health">Health & Beauty</a></li>
+                        <li><a href="categories.html#home">Home & Garden</a></li>
+                        <li><a href="categories.html#travel">Travel</a></li>
+                        <li><a href="categories.html#food">Food</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://pinterest.com" target="_blank" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CasaNova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
